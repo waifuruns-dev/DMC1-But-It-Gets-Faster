@@ -1,0 +1,21 @@
+# Build output
+build/
+out/
+*.dll
+*.lib
+*.a
+*.obj
+*.o
+*.pdb
+*.exp
+
+# Files the mod writes next to the game (not part of the source)
+*.log
+dmc1_faster_speed.txt
+
+# Editors / OS
+.vs/
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
